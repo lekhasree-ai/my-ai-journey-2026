@@ -237,3 +237,11 @@ Goal: Spend 15 minutes every single day building, learning, and documenting AI &
 - **Today's Focus:** Stepped into **Multiple Linear Regression** with Scikit-Learn—trained an AI model using two features (`Study_Hours` and `Attendance`), extracted multiple feature coefficients (`model.coef_`), and generated multi-variable predictions with `.predict()`.
 - **Next Up:** Exploring data splitting and evaluation for Machine Learning models tomorrow!
 - 
+
+---
+
+### Day 31 - November 29, 2026
+- **Status:** Streak maintained! 🔥
+- **Today's Focus:** Learned how to prevent overfitting using **`train_test_split`** from Scikit-Learn—partitioned data into training and testing sets, trained models on training subsets, and evaluated performance on unseen test data.
+- **Next Up:** Exploring feature scaling and data preprocessing tomorrow!
+- 
