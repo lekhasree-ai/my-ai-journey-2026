@@ -245,3 +245,11 @@ Goal: Spend 15 minutes every single day building, learning, and documenting AI &
 - **Today's Focus:** Learned how to prevent overfitting using **`train_test_split`** from Scikit-Learn—partitioned data into training and testing sets, trained models on training subsets, and evaluated performance on unseen test data.
 - **Next Up:** Exploring feature scaling and data preprocessing tomorrow!
 - 
+
+---
+
+### Day 32 - November 30, 2026
+- **Status:** Streak maintained! 🔥
+- **Today's Focus:** Mastered data preprocessing with **`StandardScaler`**—prevented feature dominance by standardizing inputs to a mean of 0 and standard deviation of 1 before training machine learning models.
+- **Next Up:** Stepping into classification models tomorrow!
+- 
