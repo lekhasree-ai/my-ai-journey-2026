@@ -236,7 +236,7 @@ Goal: Spend 15 minutes every single day building, learning, and documenting AI &
 - **Status:** 30-Day Milestone Achieved! 🎉🔥
 - **Today's Focus:** Stepped into **Multiple Linear Regression** with Scikit-Learn—trained an AI model using two features (`Study_Hours` and `Attendance`), extracted multiple feature coefficients (`model.coef_`), and generated multi-variable predictions with `.predict()`.
 - **Next Up:** Exploring data splitting and evaluation for Machine Learning models tomorrow!
-- 
+  
 
 ---
 
@@ -244,7 +244,7 @@ Goal: Spend 15 minutes every single day building, learning, and documenting AI &
 - **Status:** Streak maintained! 🔥
 - **Today's Focus:** Learned how to prevent overfitting using **`train_test_split`** from Scikit-Learn—partitioned data into training and testing sets, trained models on training subsets, and evaluated performance on unseen test data.
 - **Next Up:** Exploring feature scaling and data preprocessing tomorrow!
-- 
+  
 
 ---
 
@@ -252,4 +252,12 @@ Goal: Spend 15 minutes every single day building, learning, and documenting AI &
 - **Status:** Streak maintained! 🔥
 - **Today's Focus:** Mastered data preprocessing with **`StandardScaler`**—prevented feature dominance by standardizing inputs to a mean of 0 and standard deviation of 1 before training machine learning models.
 - **Next Up:** Stepping into classification models tomorrow!
-- 
+  
+
+---
+
+### Day 33 - December 1, 2026
+- **Status:** Streak maintained! 🔥
+- **Today's Focus:** Stepped into **Classification** with Scikit-Learn—trained a **Logistic Regression** model to predict categorical outcomes (Pass/Fail), extracted prediction probabilities using `.predict_proba()`, and evaluated decision thresholds.
+- **Next Up:** Evaluating classification models with Confusion Matrices tomorrow!
+  
