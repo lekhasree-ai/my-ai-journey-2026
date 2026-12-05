@@ -269,3 +269,10 @@ Goal: Spend 15 minutes every single day building, learning, and documenting AI &
 - **Today's Focus:** Mastered classification evaluation using Scikit-Learn—built and analyzed **Confusion Matrices** (`confusion_matrix`), calculated model accuracy (`accuracy_score`), and reviewed Type I and Type II classification errors.
 - **Next Up:** Advancing further into machine learning engineering tomorrow!
   
+
+---
+
+### Day 36 - December 4, 2026
+- **Status:** Streak maintained! 🔥
+- **Today's Focus:** Mastered ensemble learning with **Random Forests** (`RandomForestClassifier`)—built a forest of multiple decision trees, leveraged majority voting for robust predictions, and prevented single-tree overfitting.
+- **Next Up:** Exploring unsupervised learning and clustering tomorrow!
